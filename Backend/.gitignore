@@ -1,0 +1,110 @@
+## .NET Core
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.csproj.user
+*.vcxproj.user
+*.pdb
+*.cache
+*.log
+*.dbmdl
+*.jfm
+*.aps
+*.vspscc
+*.vssscc
+*.sdf
+*.suo
+*.ipch
+*.psess
+*.vsp
+*.vsmdi
+TestResult*/ 
+*.publish/
+.vs/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ASP.NET Core specific
+appsettings.*.json
+secrets.json
+
+# Rider specific
+.idea/
+.idea_modules/
+*.sln.iml
+
+# User-specific files
+*.swp
+*.bak
+*.tmp
+*.orig
+*.rej
+
+# JetBrains Rider logs and workspace
+.idea/
+*.DotSettings.user
+.idea/.idea.IC/
+.idea/.idea.WebStorm/
+.idea/.idea.Rider/
+
+# Rider code inspections
+.idea/inspectionProfiles/
+
+# JetBrains IDE cache
+.idea/.cache
+.idea/.workspace
+
+# JetBrains tasks
+.idea/tasks.xml
+
+# Rider solution-wide analysis data
+.idea/.shelf/
+
+# Unit Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# NPM
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Logs
+*.log
+
+# Azure pipelines
+*.azure-pipelines.*
+
+# Docker
+docker-compose.override.yml
+.env
+
+# local tools
+.local/
+
+# backups
+*.bak
+*.tmp
+*.old
+*.orig
+
+# OS generated
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Others
+*.ncrunchproject
+*.ncrunchsolution
+.ncrunch*
+_ReSharper.Caches/
